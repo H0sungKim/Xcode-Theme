@@ -113,17 +113,17 @@
 		<key>xcode.syntax.declaration.type</key>
 		<string>0.362946 0.846428 0.998966 1</string>
 		<key>xcode.syntax.identifier.class</key>
-		<string>0.752688 0.945098 0.75181 1</string>
+		<string>0.796413 1 0.795484 1</string>
 		<key>xcode.syntax.identifier.class.system</key>
-		<string>0.900384 0.594345 0.90213 1</string>
+		<string>1 0.701391 1 1</string>
 		<key>xcode.syntax.identifier.constant</key>
 		<string>0.401549 0.717051 0.643434 1</string>
 		<key>xcode.syntax.identifier.constant.system</key>
 		<string>0.632318 0.402193 0.901151 1</string>
 		<key>xcode.syntax.identifier.function</key>
-		<string>0.508845 0.724904 0.508845 1</string>
+		<string>0.524927 0.749896 0.524927 1</string>
 		<key>xcode.syntax.identifier.function.system</key>
-		<string>0.801236 0.437919 0.801236 1</string>
+		<string>0.796736 0.398368 0.796736 1</string>
 		<key>xcode.syntax.identifier.macro</key>
 		<string>0.991311 0.560764 0.246107 1</string>
 		<key>xcode.syntax.identifier.macro.system</key>
